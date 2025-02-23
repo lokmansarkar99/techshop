@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "dashboard",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "dashboard": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "dashboard",
+    "origin"
+  ]
+}

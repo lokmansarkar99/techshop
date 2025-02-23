@@ -4,11 +4,6 @@ npm-debug.log
 yarn-error.log
 
 # Environment variables
-.env
-.env.local
-.env.development
-.env.production
-.env.test
 
 # Build files
 /build/
@@ -20,7 +15,6 @@ logs/
 *.log
 
 # Editor specific files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -49,3 +43,4 @@ coverage/
 # React Native specific
 .expo/
 .expo-shared/
+config.bat
